@@ -110,3 +110,40 @@
     transition: none;
   }
 } */
+
+/* Floating food in the header */
+.header::before,
+.header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: 30% center; /* keep the same as .header */
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+.header::before {
+  background-image: url("../img/hero-reflection.webp");
+  animation: floatReflection 3s ease-in-out infinite alternate;
+}
+.header::after {
+  background-image: url("../img/hero-food.webp");
+  animation: floatReflection 3s ease-in-out infinite alternate;
+}
+/* keep navbar and text above the picture */
+.header .navbar,
+.header .header-des {
+  position: relative;
+  z-index: 1;
+}
+/* the reflection moves the opposite way, like on water */
+@keyframes floatReflection {
+  from { transform: translateY(-8px); opacity: 1; }
+  to   { transform: translateY(10px); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .header::before,
+  .header::after {
+    animation: none;
+  }
+}

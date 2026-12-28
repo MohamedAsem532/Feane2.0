@@ -23,7 +23,7 @@
 }
 /* Header */
 .header {
-  background-image: url("../img/hero-bg.jpg");
+  background-image: url("../img/hero-backdrop.jpg");
   color: white;
   background-size: cover;
   background-position: 30% center;
@@ -221,6 +221,7 @@
 }
 .topic {
   text-align: center;
+  margin-top: 40px;
   font-family: "Dancing Script", cursive;
   font-optical-sizing: auto;
   font-weight: 700;
@@ -257,6 +258,12 @@
   background-color: var(--background-color-menu-black);
   color: var(--color-paragraph);
   transition: 0.3s ease;
+}
+.side-icon{
+  color: var(--background-color-menu-black);
+  font-size: 19px;
+  margin-right:6px;
+  
 }
 /* menu */
 .menu-container {
